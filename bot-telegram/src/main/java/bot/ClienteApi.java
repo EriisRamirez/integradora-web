@@ -12,9 +12,8 @@ import java.util.Base64;
 
 public class ClienteApi {
 
-    // En local usa 8080 (coincide con application.properties).
-    // Cuando despliegues en Railway, cambia esta URL por la de tu servicio principal.
-    public static final String URL_BASE = "http://localhost:8080";
+    // URL del servicio principal desplegado en Railway.
+    public static final String URL_BASE = "https://servicio-principal-production-692ee0a9.up.railway.app";
 
     private final HttpClient cliente = HttpClient.newHttpClient();
 

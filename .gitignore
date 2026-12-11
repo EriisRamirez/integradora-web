@@ -4,3 +4,5 @@ bot-telegram/credenciales.txt
 **/target/
 **/.idea/
 *.log
+servicio-principal/credenciales.txt
+servicio-auxiliar/credenciales.txt

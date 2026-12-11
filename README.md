@@ -15,9 +15,9 @@ Proyecto multimódulo en **Java 21** y **Spring Boot 3.2.5** con Maven (`integra
 - **Base de datos MySQL (Railway Proxy):** `sakura.proxy.rlwy.net:19571/railway`
 
 ### Entorno desplegado (Railway)
-> Actualiza estas URLs si despliegas los servicios en Railway (proyecto actual: `poetic-charm`, entorno: `production`)[cite: 1, 2]:
-- **Servicio Principal:** `[https://tu-servicio-principal.up.railway.app]`
-- **Servicio Auxiliar:** `[https://tu-servicio-auxiliar.up.railway.app]`
+> Proyecto actual en Railway: `poetic-charm` (entorno: `production`).
+- **Servicio Principal:** https://servicio-principal-production-692ee0a9.up.railway.app
+- **Servicio Auxiliar:** https://servicio-auxiliar-production.up.railway.app
 
 ---
 
