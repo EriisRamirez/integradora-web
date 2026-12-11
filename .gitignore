@@ -1,0 +1,6 @@
+bot-telegram/token.txt
+bot-telegram/credenciales.txt
+.env
+**/target/
+**/.idea/
+*.log
